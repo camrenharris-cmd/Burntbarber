@@ -1,0 +1,11 @@
+{
+  "crypto": [
+    { "symbol": "BTC_USDT", "name": "Bitcoin", "quantity": 0.05, "alert_pct": 5 },
+    { "symbol": "ETH_USDT", "name": "Ethereum", "quantity": 1.0, "alert_pct": 5 }
+  ],
+  "stocks": [
+    { "symbol": "AAPL", "name": "Apple", "quantity": 10, "alert_pct": 5 },
+    { "symbol": "MSFT", "name": "Microsoft", "quantity": 5, "alert_pct": 5 }
+  ],
+  "max_position_pct": 25
+}
